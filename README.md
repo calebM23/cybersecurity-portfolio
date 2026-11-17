@@ -6,6 +6,14 @@ CompTIA Security+ certified cybersecurity student at Collin College, completing 
 
 ## Featured Work
 
+### [Palo Alto: Threat Investigation and Control Validation](labs/palo-alto-threat-investigation/README.md)
+
+**Verified academic lab results — November 2026**
+
+Investigated simulated command-and-control traffic using Palo Alto Threat Logs and ACC. Reviewed a critical Bredolab.Gen alert and its reset-client action, validated a custom PDF signature with reset-both, and tested a dynamic domain block list: Yahoo and Google were blocked while Facebook remained accessible.
+
+**Demonstrates:** Alert triage, threat-field analysis, firewall-action review, selective policy testing, and evidence-based reporting.
+
 ### [Security Onion: Restoring Zeek Telemetry](labs/security-onion-zeek-ingestion/README.md)
 
 **Completed academic lab — September 2026**
@@ -60,7 +68,7 @@ I am transitioning from professional trucking into cybersecurity, bringing exper
 
 ## Repository Guide
 
-- [labs/](labs/README.md) — Security Onion and Wazuh case studies with screenshot evidence
+- [labs/](labs/README.md) — Palo Alto, Security Onion, and Wazuh case studies with screenshot evidence
 - [projects/](projects/README.md) — Python validation case study and recorded test results
 
 All results describe academic or independent lab work. Each case study states its completed scope and remaining work.
