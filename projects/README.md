@@ -14,6 +14,10 @@ The committed results transcript records eight fixtures: two accepted immediatel
 - [Palo Alto threat investigation and control validation](../labs/palo-alto-threat-investigation/README.md) — triaged a simulated C2 alert and validated a custom PDF signature and selective domain blocking
 - [Wazuh SIEM endpoint monitoring](../labs/wazuh-siem-deployment/README.md) — enrolled a Windows 11 endpoint and validated a controlled Event ID 4720 alert
 
+## Guided practice
+
+- [Software supply chain review](supply-chain-review/README.md) — fictional caption tool update, with an analyst worksheet and separate answer key. Investigation pending.
+
 ## Project Roadmap
 
 - Publish original Python source, schema, fixtures, and verified offline run instructions
