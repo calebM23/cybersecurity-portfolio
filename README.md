@@ -1,6 +1,6 @@
 # Caleb Morrison | Cybersecurity Portfolio
 
-CompTIA Security+ certified cybersecurity student at Collin College, completing my AAS in December 2026. I am pursuing entry-level SOC and cybersecurity analyst opportunities, with a focus on network visibility, log-ingestion troubleshooting, SIEM deployment, and clear technical documentation.
+I’m based in Dallas–Fort Worth and hold CompTIA Security+. I’m pursuing entry-level roles in security operations (SOC), network operations (NOC), IT support, and cybersecurity analysis. My lab reports show how I investigated a firewall alert, restored missing Zeek logs, and verified Windows endpoint monitoring in Wazuh.
 
 [LinkedIn](https://www.linkedin.com/in/caleb-morrison-cybersecurity) · [Labs](labs/README.md) · [Projects](projects/README.md)
 
@@ -54,7 +54,7 @@ Coursework also covers TCP/IP, DNS, DHCP, subnetting, access control, Windows/Li
 ## Education and Certifications
 
 - **CompTIA Security+** — earned July 2026
-- **Collin College, AAS in Cybersecurity** — expected December 2026
+- **Collin College** — completed coursework toward the Level 1 Cybersecurity Certificate
 - **Cisco CCNA** — planned for early 2027
 - Planning to continue into a Bachelor of Applied Technology program
 
